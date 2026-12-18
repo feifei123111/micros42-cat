@@ -56,9 +56,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Out of office: the human is on vacation, so I'm in charge now "
-    "— asleep on their pillow, and anything urgent will be knocked "
-    "off the counter."
+    "Out of office: the human is on vacation, so I'm in charge — "
+    "asleep on their pillow, and all urgent matters will be knocked "
+    "off the counter and reviewed from the floor."
 )
 
 
